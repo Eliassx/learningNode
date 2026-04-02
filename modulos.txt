@@ -1,0 +1,4 @@
+nodemon - rodar o node.js automaticamente de acordo com as mudanças feitas
+express - fazer rotas mais simples e rápido
+mongoose, mongodb, mysql - conectar com o banco de dados
+dotenv - usar as informações do arquivo '.env'

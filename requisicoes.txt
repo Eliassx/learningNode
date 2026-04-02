@@ -1,0 +1,5 @@
+GET -> Mostrar 
+POST -> Criar
+PUT -> Atualizar por completo
+PATCH -> Atualizar algo específico
+DELETE -> Deletar
